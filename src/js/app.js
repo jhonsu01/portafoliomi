@@ -300,28 +300,41 @@
   $('#year').textContent = new Date().getFullYear();
 
   /* ---------- Reveal on scroll + skill bars ---------- */
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(en => {
-      if(en.isIntersecting){
-        en.target.classList.add('in');
-        en.target.querySelectorAll && en.target.querySelectorAll('.skill-fill').forEach(f => {
-          f.style.width = f.dataset.w + '%';
-        });
-        io.unobserve(en.target);
-      }
-    });
-  }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+  function showNow(r){
+    r.classList.add('in');
+    if(r.querySelectorAll) r.querySelectorAll('.skill-fill').forEach(f => { f.style.width = f.dataset.w + '%'; });
+  }
+  let io = null;
+  if('IntersectionObserver' in window){
+    io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if(en.isIntersecting){
+          showNow(en.target);
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0, rootMargin:'0px'});
+  }
   function refreshReveals(){
     document.querySelectorAll('.reveal').forEach(r => {
-      if(firstRender){ io.observe(r); }
-      else {
-        r.classList.add('in');
-        r.querySelectorAll && r.querySelectorAll('.skill-fill').forEach(f => { f.style.width = f.dataset.w + '%'; });
-      }
+      if(firstRender){ if(io){ io.observe(r); } else { showNow(r); } }
+      else { showNow(r); }
     });
   }
   refreshReveals();
   firstRender = false;
+
+  /* ---------- Watchdog: si los proyectos no se renderizaron (fallo de red/cache/JS), avisa ---------- */
+  setTimeout(function(){
+    const pg = document.getElementById('projectsGrid');
+    if(pg && !pg.children.length){
+      const d = document.createElement('div');
+      d.style.cssText = 'grid-column:1/-1;text-align:center;padding:34px 22px;background:var(--papel,#fffdf7);border:1px solid var(--border,#e5dbc8);border-radius:8px;color:var(--tinta,#241f1b);cursor:pointer;font-family:ui-monospace,monospace;font-size:13px';
+      d.innerHTML = '⚠️ Los proyectos no se cargaron (probable caché antigua del navegador).<br><br><strong style="font-size:15px">Toca aquí para recargar sin caché</strong>';
+      d.onclick = function(){ location.reload(true); };
+      pg.appendChild(d);
+    }
+  }, 3500);
 
   /* ---------- Iconos SVG inline (sin dependencias) ---------- */
   function svgIcon(name){
