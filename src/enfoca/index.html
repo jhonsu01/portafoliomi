@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="papel">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enfoca — Bloqueador minimalista de apps para Android</title>
+<meta name="description" content="Enfoca bloquea las aplicaciones que te distraen, en tiempo real y con horarios automáticos. 100% local: sin cuentas, sin anuncios y sin suscripciones. Próximamente en Google Play.">
+<meta name="theme-color" content="#f7f1e3">
+<meta property="og:title" content="Enfoca — Recupera tu atención">
+<meta property="og:description" content="Bloquea las apps que te roban tiempo: bloqueo rápido en un toque, perfiles por horario y modo estricto anti-evasión. Todo dentro de tu teléfono.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23241f1b'/><text x='50' y='68' font-family='Georgia' font-size='44' fill='%238c5a31' text-anchor='middle'>E</text></svg>">
+<style>
+:root{
+  --papel:#fffdf7; --crema:#f7f1e3; --hundido:#f2ead9; --borde:#e5dbc8; --borde-s:#d4c7ac;
+  --tinta:#241f1b; --fuerte:#4a4139; --texto:#5d524b; --apagado:#71675d; --apoyo:#8e8070;
+  --bronce:#8c5a31; --bronce-hover:#73492a; --bronce-suave:#f6e9dc; --melocoton:#fbd3be;
+  --bien:#3f6b47; --display:"Instrument Serif","Red Hat Mono",Georgia,serif;
+  --ui:"Red Hat Mono",ui-monospace,monospace; --prosa:ui-sans-serif,system-ui,sans-serif;
+  --radio:6px; --radio-b:999px; --shadow:0 4px 16px -4px rgba(93,82,75,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--crema);color:var(--texto);font-family:var(--ui);font-size:15px;line-height:1.65;
+  letter-spacing:-.018em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);background:rgba(247,241,227,.82);border-bottom:1px solid var(--borde)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--tinta)}
+.brand .mark{width:30px;height:30px;border-radius:7px;background:var(--tinta);color:var(--crema);display:grid;place-items:center;font-family:var(--display);font-size:17px}
+.nav-links{display:flex;gap:22px;font-size:13px;color:var(--apagado)}
+.nav-links a:hover{color:var(--tinta)}
+.badge-review{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:var(--radio-b);background:var(--hundido);border:1px solid var(--borde-s);color:var(--apagado);font-size:12.5px;font-weight:500}
+.badge-review .dot{width:6px;height:6px;border-radius:50%;background:var(--bronce);box-shadow:0 0 8px var(--bronce);animation:p 2s infinite}
+@media(max-width:680px){.nav-links{display:none}}
+
+/* Hero */
+.hero{padding:84px 0 64px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:var(--radio);background:var(--papel);
+  border:1px solid var(--borde);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--apagado);margin-bottom:26px}
+.eyebrow .pulse{width:6px;height:6px;border-radius:50%;background:var(--bien);box-shadow:0 0 8px var(--bien);animation:p 2s infinite}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(2.6rem,7vw,4.4rem);color:var(--tinta);
+  letter-spacing:-.035em;line-height:1.04;margin-bottom:18px;text-wrap:balance}
+.hero h1 .accent{color:var(--bronce)}
+.hero .lead{max-width:58ch;margin:0 auto 32px;font-family:var(--prosa);font-size:clamp(1.05rem,2vw,1.2rem);color:var(--apagado);line-height:1.6}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:var(--radio-b);font-family:var(--ui);
+  font-weight:500;font-size:13px;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--tinta);color:var(--crema)}
+.btn-primary:hover{background:var(--fuerte);transform:translateY(-1px)}
+.btn-marca{background:var(--bronce);color:var(--papel)}
+.btn-marca:hover{background:var(--bronce-hover);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--fuerte);border-color:var(--borde-s)}
+.btn-ghost:hover{background:var(--papel)}
+.btn[disabled]{opacity:.55;cursor:default}
+.btn-primary[disabled]:hover,.btn-marca[disabled]:hover{transform:none;background:var(--tinta)}
+.btn-marca[disabled]:hover{background:var(--bronce)}
+
+/* Phone mock: focus screen */
+.phone-frame{max-width:280px;margin:0 auto 30px;aspect-ratio:9/18;border-radius:34px;background:var(--tinta);
+  padding:10px;box-shadow:0 30px 60px -20px rgba(36,31,27,.4),0 0 0 1px var(--borde-s)}
+.phone-screen{width:100%;height:100%;border-radius:26px;background:var(--hundido);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;padding:24px;text-align:center;position:relative;overflow:hidden}
+.phone-screen::after{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:70px;height:5px;border-radius:99px;background:var(--borde)}
+.focus-card{background:var(--papel);border:1px solid var(--borde);border-radius:14px;box-shadow:var(--shadow);padding:20px 18px;width:150px}
+.focus-lock{font-size:26px;margin-bottom:6px}
+.focus-title{font-family:var(--prosa);font-size:12px;font-weight:600;color:var(--tinta);margin-bottom:2px}
+.focus-app{font-size:10px;color:var(--apoyo);margin-bottom:12px}
+.focus-timer{font-family:var(--display);font-size:2.1rem;color:var(--bronce);line-height:1;margin-bottom:12px}
+.focus-profile{font-size:10px;color:var(--apagado);background:var(--hundido);border-radius:99px;padding:4px 10px;display:inline-block;margin-bottom:12px}
+.focus-btn{display:block;width:100%;background:var(--tinta);color:var(--crema);font-size:11px;font-family:var(--ui);padding:8px 0;border-radius:99px}
+.phone-label{font-size:10px;color:var(--apoyo);margin-top:18px;text-transform:uppercase;letter-spacing:.1em}
+
+/* Section */
+section{padding:64px 0}
+.section-head{margin-bottom:40px}
+.section-head .kicker{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--bronce);font-weight:500;margin-bottom:8px}
+.section-head h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.5rem);font-weight:400;color:var(--tinta);letter-spacing:-.03em}
+.section-head p{color:var(--apagado);margin-top:8px;font-family:var(--prosa);max-width:54ch}
+
+/* Features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.feature{background:var(--papel);border:1px solid var(--borde);border-radius:var(--radio);padding:22px;transition:.2s}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--borde-s)}
+.feature .ico{font-size:24px;margin-bottom:12px;display:block}
+.feature h3{font-family:var(--prosa);font-size:15px;font-weight:600;color:var(--tinta);margin-bottom:6px}
+.feature p{font-size:13.5px;color:var(--apagado);font-family:var(--prosa)}
+
+/* Strict mode highlight */
+.strict-banner{background:var(--papel);border:1px solid var(--borde);border-radius:12px;padding:30px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start}
+.strict-banner .ico{font-size:34px}
+.strict-banner h3{font-family:var(--display);font-size:1.5rem;color:var(--tinta);margin-bottom:8px;font-weight:400}
+.strict-banner p{color:var(--apagado);font-family:var(--prosa);font-size:14px;margin-bottom:8px}
+.strict-banner ul{padding-left:1.2rem;font-family:var(--prosa);font-size:14px;color:var(--texto)}
+.strict-banner li{margin-bottom:5px}
+@media(max-width:680px){.strict-banner{grid-template-columns:1fr}}
+
+/* Privacy banner */
+.privacy-banner{background:var(--papel);border:1px solid var(--borde);border-radius:12px;padding:28px;text-align:center}
+.privacy-banner .ico{font-size:28px;margin-bottom:10px}
+.privacy-banner h3{font-family:var(--display);font-size:1.5rem;color:var(--tinta);margin-bottom:8px}
+.privacy-banner p{color:var(--apagado);font-family:var(--prosa);max-width:56ch;margin:0 auto 16px}
+.legal-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+
+/* Pricing */
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;max-width:760px;margin:0 auto}
+.price-card{background:var(--papel);border:1px solid var(--borde);border-radius:12px;padding:28px 24px;position:relative;transition:.2s;display:flex;flex-direction:column}
+.price-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.price-card.featured{border-color:var(--bronce);border-width:1.5px;background:linear-gradient(180deg,var(--bronce-suave),var(--papel))}
+.price-tag{position:absolute;top:-11px;right:20px;background:var(--bronce);color:var(--papel);font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:99px}
+.price-name{font-family:var(--display);font-size:1.5rem;color:var(--tinta);margin-bottom:6px;font-weight:400}
+.price-amt{font-family:var(--display);font-size:2.6rem;color:var(--bronce);line-height:1;margin-bottom:4px}
+.price-amt small{font-size:1rem;color:var(--apoyo);font-family:var(--ui)}
+.price-amt.free{color:var(--bien)}
+.price-sub{font-size:12px;color:var(--apoyo);font-family:var(--ui);margin-bottom:18px}
+.price-feats{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:22px;flex:1}
+.price-feats li{font-size:13.5px;color:var(--texto);font-family:var(--prosa);padding-left:24px;position:relative}
+.price-feats li::before{content:"✓";position:absolute;left:0;color:var(--bronce);font-weight:700}
+.price-feats li.no::before{content:"—";color:var(--apoyo);font-weight:400}
+.btn-block{display:flex;justify-content:center}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px;max-width:720px;margin:0 auto}
+.q{background:var(--papel);border:1px solid var(--borde);border-radius:var(--radio);overflow:hidden}
+.q summary{padding:15px 18px;cursor:pointer;font-size:14px;font-weight:500;color:var(--tinta);list-style:none;display:flex;justify-content:space-between;align-items:center}
+.q summary::-webkit-details-marker{display:none}
+.q summary::after{content:"+";color:var(--bronce);font-size:18px;font-weight:600}
+.q[open] summary::after{content:"–"}
+.q .a{padding:0 18px 16px;font-size:13.5px;color:var(--apagado);font-family:var(--prosa)}
+.q .a a{color:var(--bronce);text-decoration:underline}
+
+/* CTA */
+.cta{text-align:center;padding:80px 0}
+.cta h2{font-family:var(--display);font-size:clamp(2rem,5vw,2.8rem);font-weight:400;color:var(--tinta);margin-bottom:14px}
+.cta .accent{color:var(--bronce)}
+.cta p{color:var(--apagado);max-width:48ch;margin:0 auto 28px;font-family:var(--prosa)}
+
+/* Footer */
+footer{border-top:1px solid var(--borde);padding:28px 0;text-align:center;color:var(--apoyo);font-size:12.5px}
+footer a{color:var(--apagado)}
+footer .links{display:flex;gap:18px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
+
+@media(max-width:680px){.hero{padding:60px 0 48px}.hero h1{font-size:2.6rem}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="/enfoca/" class="brand"><span class="mark">E</span> Enfoca</a>
+    <div class="nav-links">
+      <a href="#funciones">Funciones</a>
+      <a href="#estricto">Modo Estricto</a>
+      <a href="#precios">Precios</a>
+      <a href="#privacidad">Privacidad</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <span class="badge-review"><span class="dot"></span> En revisión en Google Play</span>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="pulse"></span> App Android · 100% local · En revisión en Google Play</span>
+    <h1>Recupera tu atención.<br><span class="accent">Bloquea lo que te distrae.</span></h1>
+    <p class="lead">Enfoca bloquea las aplicaciones que te roban tiempo —en tiempo real, con horarios automáticos y modo estricto anti-evasión— sin salir de tu teléfono. Sin cuentas, sin anuncios y sin suscripciones.</p>
+    <div class="hero-cta">
+      <button class="btn btn-primary" disabled>📱 Próximamente en Google Play</button>
+      <a href="#funciones" class="btn btn-ghost">Ver funciones</a>
+    </div>
+    <div class="phone-frame">
+      <div class="phone-screen">
+        <div class="focus-card">
+          <div class="focus-lock">🔒</div>
+          <div class="focus-title">App bloqueada</div>
+          <div class="focus-app">Redes sociales</div>
+          <div class="focus-timer">42:17</div>
+          <div class="focus-profile">Trabajo · Lun–Vie 9:00–18:00</div>
+          <span class="focus-btn">Volver al inicio</span>
+        </div>
+        <div class="phone-label">Pantalla de enfoque · En vivo</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="funciones">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Funciones</div>
+      <h2>Todo lo esencial para concentrarte, nada de relleno</h2>
+      <p>Interfaz oscura minimalista, ligera (~2.3 MB) y rápida. Cada función existe para proteger tu tiempo de concentración.</p>
+    </div>
+    <div class="features">
+      <div class="feature"><span class="ico">⚡</span><h3>Bloqueo Rápido en un toque</h3><p>Activa una sesión de enfoque en segundos: 15, 25, 45, 60 o 90 minutos. Buscador rápido de todas tus apps con sus íconos reales y contador regresivo en vivo.</p></div>
+      <div class="feature"><span class="ico">📅</span><h3>Perfiles automáticos por horario</h3><p>Rutinas por días de la semana (Lunes a Domingo) y franjas personalizadas. Soporta horarios nocturnos que cruzan la medianoche (ej. 22:00 a 07:00) y bloqueos de 24 horas. Atajos rápidos «Lun–Vie» o «Todos los días».</p></div>
+      <div class="feature"><span class="ico">🎯</span><h3>Pantalla de enfoque en vivo</h3><p>Al abrir una app bloqueada, Enfoca la intercepta al instante: muestra el perfil activo, el tiempo restante y un botón directo para volver al inicio. Nunca bloquea llamadas, emergencias ni el teclado.</p></div>
+      <div class="feature"><span class="ico">🔐</span><h3>Huella digital o PIN del teléfono</h3><p>Exige tu huella, rostro o PIN del dispositivo para desbloquear o editar horarios. Gestionado 100% por el autenticador de Android: Enfoca nunca guarda huellas ni PIN.</p></div>
+      <div class="feature"><span class="ico">📊</span><h3>Estadísticas 100% locales</h3><p>Cuántas distracciones detuviste hoy y en los últimos 7 días, ranking de las apps que más intentaste abrir y registro de actividad reciente. Historial limpiable en un toque; nada se sube a internet.</p></div>
+      <div class="feature"><span class="ico">🌍</span><h3>9 idiomas + Automático</h3><p>Cambio instantáneo dentro de la app o detección automática del idioma del sistema: English, Español, Português, Français, Deutsch, Русский, 简体中文, 日本語, 한국어.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="estricto">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Anti-evasión</div>
+      <h2>Modo Estricto: el bloqueo que no se deja esquivar</h2>
+    </div>
+    <div class="strict-banner">
+      <span class="ico">🔒</span>
+      <div>
+        <p>Un bloqueo que puedes cancelar con dos toques no es un bloqueo. En Modo Estricto, Enfoca se mantiene firme mientras el temporizador o el perfil estén activos:</p>
+        <ul>
+          <li><strong>No se puede cancelar un temporizador</strong> ni apagar/editar un perfil mientras está activo.</li>
+          <li><strong>Protege los Ajustes del sistema</strong> durante la sesión estricta, para no desactivar el servicio antes de tiempo.</li>
+          <li><strong>Persiste tras reiniciar el teléfono:</strong> el bloqueo vuelve a activarse automáticamente.</li>
+          <li>Desbloquear requiere tu <strong>huella digital o el PIN del dispositivo</strong>, gestionado por el autenticador interno de Android.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="precios">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center">
+      <div class="kicker">Precios simples</div>
+      <h2>Empieza gratis, desbloquea cuando quieras</h2>
+      <p style="margin-left:auto;margin-right:auto">Sin suscripciones y sin renovaciones. Un único pago y es tuyo para siempre.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-name">Gratis</div>
+        <div class="price-amt free">$0<small> / siempre</small></div>
+        <div class="price-sub">Bloqueo esencial completo</div>
+        <ul class="price-feats">
+          <li>Bloqueo Rápido ilimitado</li>
+          <li>Modo Estricto y protección de Ajustes</li>
+          <li>Bloqueo con huella digital o PIN</li>
+          <li>Estadísticas locales y 9 idiomas</li>
+          <li><strong>1 perfil de horario activo</strong></li>
+          <li class="no">Edición instantánea de perfiles (espera de 24 horas)</li>
+        </ul>
+        <div class="btn-block"><button class="btn btn-ghost" disabled>Descargar gratis · Próximamente</button></div>
+      </div>
+      <div class="price-card featured">
+        <span class="price-tag">Recomendado</span>
+        <div class="price-name">Enfoca Pro</div>
+        <div class="price-amt">$7.99<small> USD · pago único</small></div>
+        <div class="price-sub">Licencia de por vida</div>
+        <ul class="price-feats">
+          <li><strong>Perfiles de horario ilimitados</strong></li>
+          <li><strong>Edición instantánea</strong>, sin esperas disciplinarias</li>
+          <li>Todas las funciones de la versión gratis</li>
+          <li>Sin suscripciones ni renovaciones</li>
+          <li>Se restaura solo al cambiar de teléfono (vía Google Play)</li>
+        </ul>
+        <div class="btn-block"><button class="btn btn-marca" disabled>Conseguirla en Google Play · Próximamente</button></div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--apoyo);font-size:12.5px;margin-top:22px;font-family:var(--ui)">La compra se gestiona con Google Play Billing · Pago único vitalicio · Sin caducidad</p>
+  </div>
+</section>
+
+<section id="privacidad">
+  <div class="wrap">
+    <div class="privacy-banner">
+      <div class="ico">🛡️</div>
+      <h3>Tus datos no salen de tu teléfono</h3>
+      <p>Enfoca es <strong>privacidad por diseño</strong>: sin cuentas, sin servidores propios, sin nube, sin anuncios ni rastreadores. Tus horarios y estadísticas viven exclusivamente en tu dispositivo, y el servicio de accesibilidad está configurado para <strong>no poder leer el contenido de pantalla</strong>. Detalles en la política.</p>
+      <div class="legal-links">
+        <a href="/enfoca/privacy.html" class="btn btn-marca">Política de Privacidad →</a>
+        <a href="/enfoca/privacy-en.html" class="btn btn-ghost">Privacy Policy (EN)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Preguntas frecuentes</div>
+      <h2>Lo que quieres saber</h2>
+    </div>
+    <div class="faq">
+      <details class="q"><summary>¿Cuánto cuesta?</summary><div class="a">La descarga es <strong>gratuita</strong> e incluye el Bloqueo Rápido ilimitado, el Modo Estricto, la protección biométrica, las estadísticas y los 9 idiomas, con <strong>1 perfil de horario activo</strong>. <strong>Enfoca Pro cuesta $7.99 USD como pago único vitalicio</strong> (sin suscripción ni renovaciones) y desbloquea perfiles ilimitados con edición instantánea.</div></details>
+      <details class="q"><summary>¿Enfoca lee lo que hay en mi pantalla?</summary><div class="a">No. El servicio de accesibilidad está configurado explícitamente con <code style="background:var(--hundido);padding:.1em .4em;border-radius:3px;font-size:.9em">canRetrieveWindowContent="false"</code>: técnicamente no puede leer textos, botones ni contenido visual de otras apps. Solo detecta el nombre del paquete de la app abierta para saber si coincide con una regla de bloqueo tuya.</div></details>
+      <details class="q"><summary>¿Guarda mi huella digital o mi PIN?</summary><div class="a">Jamás. La verificación se hace con la API oficial de Android (BiometricPrompt) dentro del entorno seguro del dispositivo; Enfoca solo recibe un «sí» o un «no». Tu huella y tu PIN nunca salen del sistema.</div></details>
+      <details class="q"><summary>¿Qué pasa si reinicio el teléfono?</summary><div class="a">El bloqueo persiste: al reiniciar, Enfoca reactiva automáticamente los temporizadores y perfiles estrictos que estaban vigentes. No hay que hacer nada.</div></details>
+      <details class="q"><summary>¿Qué teléfono necesito?</summary><div class="a">Android 8.0 (API 26) o superior. La descarga optimizada pesa <strong>~2.3 MB</strong>: es una app deliberadamente ligera.</div></details>
+      <details class="q"><summary>¿Puede bloquear llamadas o emergencias por error?</summary><div class="a">No. La pantalla de enfoque tiene exclusiones automáticas de seguridad: nunca se bloquean las llamadas, las emergencias, la pantalla de inicio ni el teclado.</div></details>
+      <details class="q"><summary>¿En qué idiomas está?</summary><div class="a">Nueve idiomas con cambio instantáneo dentro de la app o detección automática del idioma del sistema: English, Español, Português, Français, Deutsch, Русский, 简体中文, 日本語 y 한국어.</div></details>
+      <details class="q"><summary>¿Cuándo estará disponible?</summary><div class="a">Enfoca está <strong>en revisión en Google Play</strong> en este momento. Cuando se apruebe, la ficha de descarga se publicará en esta misma página.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Tu atención vale más<br><span class="accent">que un scroll infinito.</span></h2>
+    <p>Enfoca llegará pronto a Google Play. Vuelve cuando se publique o escríbenos para saber más.</p>
+    <div class="hero-cta" style="margin-bottom:0">
+      <button class="btn btn-primary" disabled>📱 Próximamente en Google Play</button>
+      <a href="mailto:jaiverbot77@gmail.com" class="btn btn-ghost">✉️ Contactar</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="/enfoca/privacy.html">Política de Privacidad</a>
+      <a href="/enfoca/privacy-en.html">Privacy Policy (EN)</a>
+      <a href="mailto:jaiverbot77@gmail.com">Soporte</a>
+      <a href="https://serviciosconiabyjhonsu.com">© Jhon Supelano</a>
+    </div>
+    © 2026 Enfoca · Desarrollado por jhonsu01 · <a href="mailto:jaiverbot77@gmail.com">jaiverbot77@gmail.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
