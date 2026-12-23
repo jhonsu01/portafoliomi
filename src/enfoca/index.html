@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Enfoca — Bloqueador minimalista de apps para Android</title>
-<meta name="description" content="Enfoca bloquea las aplicaciones que te distraen, en tiempo real y con horarios automáticos. 100% local: sin cuentas, sin anuncios y sin suscripciones. Próximamente en Google Play.">
+<meta name="description" content="Enfoca bloquea las aplicaciones que te distraen, en tiempo real y con horarios automáticos. 100% local: sin cuentas, sin anuncios y sin suscripciones. Ya disponible en Google Play.">
 <meta name="theme-color" content="#f7f1e3">
 <meta property="og:title" content="Enfoca — Recupera tu atención">
 <meta property="og:description" content="Bloquea las apps que te roban tiempo: bloqueo rápido en un toque, perfiles por horario y modo estricto anti-evasión. Todo dentro de tu teléfono.">
@@ -33,8 +33,7 @@ a{color:inherit;text-decoration:none}
 .brand .mark{width:30px;height:30px;border-radius:7px;background:var(--tinta);color:var(--crema);display:grid;place-items:center;font-family:var(--display);font-size:17px}
 .nav-links{display:flex;gap:22px;font-size:13px;color:var(--apagado)}
 .nav-links a:hover{color:var(--tinta)}
-.badge-review{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:var(--radio-b);background:var(--hundido);border:1px solid var(--borde-s);color:var(--apagado);font-size:12.5px;font-weight:500}
-.badge-review .dot{width:6px;height:6px;border-radius:50%;background:var(--bronce);box-shadow:0 0 8px var(--bronce);animation:p 2s infinite}
+.badge-play{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:var(--radio-b);background:var(--bronce);color:var(--papel);font-size:12.5px;font-weight:500}
 @media(max-width:680px){.nav-links{display:none}}
 
 /* Hero */
@@ -56,9 +55,6 @@ a{color:inherit;text-decoration:none}
 .btn-marca:hover{background:var(--bronce-hover);transform:translateY(-1px)}
 .btn-ghost{background:transparent;color:var(--fuerte);border-color:var(--borde-s)}
 .btn-ghost:hover{background:var(--papel)}
-.btn[disabled]{opacity:.55;cursor:default}
-.btn-primary[disabled]:hover,.btn-marca[disabled]:hover{transform:none;background:var(--tinta)}
-.btn-marca[disabled]:hover{background:var(--bronce)}
 
 /* Phone mock: focus screen */
 .phone-frame{max-width:280px;margin:0 auto 30px;aspect-ratio:9/18;border-radius:34px;background:var(--tinta);
@@ -159,17 +155,17 @@ footer .links{display:flex;gap:18px;justify-content:center;margin-bottom:10px;fl
       <a href="#privacidad">Privacidad</a>
       <a href="#faq">FAQ</a>
     </div>
-    <span class="badge-review"><span class="dot"></span> En revisión en Google Play</span>
+    <a href="https://play.google.com/store/apps/details?id=com.jhonsu01.enfoca" class="badge-play" target="_blank" rel="noopener">📱 Disponible en Google Play</a>
   </div>
 </nav>
 
 <header class="hero">
   <div class="wrap">
-    <span class="eyebrow"><span class="pulse"></span> App Android · 100% local · En revisión en Google Play</span>
+    <span class="eyebrow"><span class="pulse"></span> App Android · 100% local · Ya disponible en Google Play</span>
     <h1>Recupera tu atención.<br><span class="accent">Bloquea lo que te distrae.</span></h1>
     <p class="lead">Enfoca bloquea las aplicaciones que te roban tiempo —en tiempo real, con horarios automáticos y modo estricto anti-evasión— sin salir de tu teléfono. Sin cuentas, sin anuncios y sin suscripciones.</p>
     <div class="hero-cta">
-      <button class="btn btn-primary" disabled>📱 Próximamente en Google Play</button>
+      <a href="https://play.google.com/store/apps/details?id=com.jhonsu01.enfoca" class="btn btn-primary" target="_blank" rel="noopener">Descargar en Google Play →</a>
       <a href="#funciones" class="btn btn-ghost">Ver funciones</a>
     </div>
     <div class="phone-frame">
@@ -247,7 +243,7 @@ footer .links{display:flex;gap:18px;justify-content:center;margin-bottom:10px;fl
           <li><strong>1 perfil de horario activo</strong></li>
           <li class="no">Edición instantánea de perfiles (espera de 24 horas)</li>
         </ul>
-        <div class="btn-block"><button class="btn btn-ghost" disabled>Descargar gratis · Próximamente</button></div>
+        <div class="btn-block"><a href="https://play.google.com/store/apps/details?id=com.jhonsu01.enfoca" class="btn btn-ghost" target="_blank" rel="noopener">Descargar gratis</a></div>
       </div>
       <div class="price-card featured">
         <span class="price-tag">Recomendado</span>
@@ -261,7 +257,7 @@ footer .links{display:flex;gap:18px;justify-content:center;margin-bottom:10px;fl
           <li>Sin suscripciones ni renovaciones</li>
           <li>Se restaura solo al cambiar de teléfono (vía Google Play)</li>
         </ul>
-        <div class="btn-block"><button class="btn btn-marca" disabled>Conseguirla en Google Play · Próximamente</button></div>
+        <div class="btn-block"><a href="https://play.google.com/store/apps/details?id=com.jhonsu01.enfoca" class="btn btn-marca" target="_blank" rel="noopener">Conseguirla en Google Play</a></div>
       </div>
     </div>
     <p style="text-align:center;color:var(--apoyo);font-size:12.5px;margin-top:22px;font-family:var(--ui)">La compra se gestiona con Google Play Billing · Pago único vitalicio · Sin caducidad</p>
@@ -301,7 +297,7 @@ footer .links{display:flex;gap:18px;justify-content:center;margin-bottom:10px;fl
       <details class="q"><summary>¿Qué teléfono necesito?</summary><div class="a">Android 8.0 (API 26) o superior. La descarga optimizada pesa <strong>~2.3 MB</strong>: es una app deliberadamente ligera.</div></details>
       <details class="q"><summary>¿Puede bloquear llamadas o emergencias por error?</summary><div class="a">No. La pantalla de enfoque tiene exclusiones automáticas de seguridad: nunca se bloquean las llamadas, las emergencias, la pantalla de inicio ni el teclado.</div></details>
       <details class="q"><summary>¿En qué idiomas está?</summary><div class="a">Nueve idiomas con cambio instantáneo dentro de la app o detección automática del idioma del sistema: English, Español, Português, Français, Deutsch, Русский, 简体中文, 日本語 y 한국어.</div></details>
-      <details class="q"><summary>¿Cuándo estará disponible?</summary><div class="a">Enfoca está <strong>en revisión en Google Play</strong> en este momento. Cuando se apruebe, la ficha de descarga se publicará en esta misma página.</div></details>
+      <details class="q"><summary>¿Dónde descargo la app?</summary><div class="a">Ya está disponible y aprobada en Google Play: <a href="https://play.google.com/store/apps/details?id=com.jhonsu01.enfoca" target="_blank" rel="noopener">ficha de Enfoca en Google Play</a>. La descarga y el plan gratuito no cuestan nada; Enfoca Pro se desbloquea desde la propia app cuando quieras.</div></details>
     </div>
   </div>
 </section>
@@ -309,9 +305,9 @@ footer .links{display:flex;gap:18px;justify-content:center;margin-bottom:10px;fl
 <section class="cta">
   <div class="wrap">
     <h2>Tu atención vale más<br><span class="accent">que un scroll infinito.</span></h2>
-    <p>Enfoca llegará pronto a Google Play. Vuelve cuando se publique o escríbenos para saber más.</p>
+    <p>Enfoca ya está disponible en Google Play. Descarga la versión gratis y desbloquea Enfoca Pro cuando quieras.</p>
     <div class="hero-cta" style="margin-bottom:0">
-      <button class="btn btn-primary" disabled>📱 Próximamente en Google Play</button>
+      <a href="https://play.google.com/store/apps/details?id=com.jhonsu01.enfoca" class="btn btn-primary" target="_blank" rel="noopener">Descargar en Google Play →</a>
       <a href="mailto:jaiverbot77@gmail.com" class="btn btn-ghost">✉️ Contactar</a>
     </div>
   </div>

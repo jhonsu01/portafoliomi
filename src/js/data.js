@@ -52,6 +52,22 @@ const SKILLS = [
 
 const PROJECTS = [
   {
+    name: "Enfoca",
+    play: "https://play.google.com/store/apps/details?id=com.jhonsu01.enfoca",
+    site: "https://serviciosconiabyjhonsu.com/enfoca/",
+    image: "img/enfoca.jpg",
+    category: "Productividad",
+    tagline: "Bloquea las apps que te distraen y protege tu tiempo de enfoque",
+    description: "App publicada en Google Play que bloquea aplicaciones distractoras en tiempo real: bloqueo rápido en un toque, perfiles por horario y Modo Estricto anti-evasión protegido con la huella del teléfono. 100% local: sin cuentas, sin anuncios y sin suscripciones.",
+    tech: ["Kotlin", "Jetpack Compose", "Room", "DataStore"],
+    features: [
+      "Bloqueo rápido de 15 a 90 minutos en un toque",
+      "Perfiles por horario, incluso nocturnos",
+      "Modo Estricto anti-evasión con huella o PIN",
+      "Estadísticas 100% locales en 9 idiomas"
+    ]
+  },
+  {
     name: "SafeVault",
     play: "https://play.google.com/store/apps/details?id=com.jhonsu.safevault",
     site: "https://serviciosconiabyjhonsu.com/safevault/",
