@@ -45,6 +45,7 @@ profile:{
 cats:{"Tienda de Apps":"App Store","Productividad":"Productivity","Seguridad":"Security","Privacidad":"Privacy","Entretenimiento":"Entertainment","Plataformas":"Platforms"},
 groups:{"Móvil":"Mobile","Desktop":"Desktop","Web":"Web","Backend":"Backend","IA":"AI","Seguridad":"Security","Web3":"Web3","Infra":"Infra"},
 projects:{
+  "Libris":{t:"Read without distractions and listen to your books offline",d:"E-book and document reader for Android and Windows that keeps your library, quotes and progress only on your devices. Turns any book into an audiobook with offline neural voices in 9 languages and syncs your phone with your PC over local Wi-Fi, no cloud. Coming soon to Google Play and the Microsoft Store."},
   "Enfoca":{t:"Block the apps that distract you and protect your focus time",d:"App on Google Play that blocks distracting apps in real time: one-tap Quick Block, schedule-based profiles and an anti-evasion Strict Mode protected by your phone's fingerprint. 100% local: no accounts, no ads, no subscriptions."},
   "SafeVault":{t:"Sensitive photos, detected by on-device AI and encrypted with AES-256",d:"App on Google Play that scans your gallery and camera with on-device AI (circuit consensus), detects sensitive images and stores them encrypted in AES-256 vaults with portable .svbk backups. No cloud, no accounts: nothing leaves your device."},
   "Sunsam Apps Store":{t:"The showcase of all my applications, in one store",d:"Own app store compiling every project by the developer: a page per app with description, screenshots and direct APK download. Web version deployed on GitHub Pages plus a store APK for Android."},
@@ -116,6 +117,7 @@ profile:{
 cats:{"Tienda de Apps":"Boutique d'apps","Productividad":"Productivité","Seguridad":"Sécurité","Privacidad":"Confidentialité","Entretenimiento":"Divertissement","Plataformas":"Plateformes"},
 groups:{"Móvil":"Mobile","Desktop":"Desktop","Web":"Web","Backend":"Backend","IA":"IA","Seguridad":"Sécurité","Web3":"Web3","Infra":"Infra"},
 projects:{
+  "Libris":{t:"Lisez sans distractions et écoutez vos livres hors ligne",d:"Lecteur de livres numériques et de documents pour Android et Windows qui garde votre bibliothèque, vos citations et votre progression uniquement sur vos appareils. Transforme n'importe quel livre en livre audio grâce à des voix neuronales hors ligne en 9 langues et synchronise votre téléphone avec votre PC via le Wi-Fi local, sans cloud. Bientôt sur Google Play et le Microsoft Store."},
   "Enfoca":{t:"Bloquez les apps qui vous distraient et protégez votre temps de concentration",d:"App sur Google Play qui bloque en temps réel les applications distrayantes : blocage rapide en un geste, profils par horaire et Mode Strict anti-contournement protégé par l'empreinte du téléphone. 100 % local : pas de compte, pas de publicité, pas d'abonnement."},
   "SafeVault":{t:"Photos sensibles détectées par une IA locale et chiffrées en AES-256",d:"App sur Google Play qui analyse la galerie et l'appareil photo avec une IA locale (consensus de circuits), détecte les images sensibles et les stocke chiffrées dans des coffres AES-256 avec sauvegardes .svbk portables. Sans cloud, sans compte : rien ne quitte l'appareil."},
   "Sunsam Apps Store":{t:"La vitrine de toutes mes applications, en une seule boutique",d:"Boutique d'applications personnelle qui recueille tous les projets du développeur : une fiche par app avec description, captures et téléchargement direct de l'APK. Version web sur GitHub Pages et APK de la boutique pour Android."},
@@ -187,6 +189,7 @@ profile:{
 cats:{"Tienda de Apps":"Loja de Apps","Productividad":"Produtividade","Seguridad":"Segurança","Privacidad":"Privacidade","Entretenimiento":"Entretenimento","Plataformas":"Plataformas"},
 groups:{"Móvil":"Móvel","Desktop":"Desktop","Web":"Web","Backend":"Backend","IA":"IA","Segurança":"Segurança","Web3":"Web3","Infra":"Infra"},
 projects:{
+  "Libris":{t:"Leia sem distrações e ouça seus livros sem conexão",d:"Leitor de e-books e documentos para Android e Windows que guarda sua biblioteca, citações e progresso apenas nos seus dispositivos. Transforma qualquer livro em audiobook com vozes neurais offline em 9 idiomas e sincroniza seu celular com o PC pela rede Wi-Fi local, sem nuvem. Em breve no Google Play e na Microsoft Store."},
   "Enfoca":{t:"Bloqueie os apps que distraem você e proteja seu tempo de foco",d:"App no Google Play que bloqueia aplicativos que distraem em tempo real: bloqueio rápido com um toque, perfis por horário e Modo Estrito anti-evasão protegido pela digital do telefone. 100% local: sem contas, sem anúncios e sem assinaturas."},
   "SafeVault":{t:"Fotos sensíveis detectadas por IA local e criptografadas com AES-256",d:"App no Google Play que analisa galeria e câmera com IA local (consenso de circuitos), detecta imagens sensíveis e as guarda criptografadas em vaults AES-256 com backups .svbk portáteis. Sem nuvem, sem contas: nada sai do dispositivo."},
   "Sunsam Apps Store":{t:"A vitrine de todos os meus aplicativos, em uma só loja",d:"Loja de aplicativos própria que reúne todos os projetos do desenvolvedor: uma ficha por app com descrição, capturas e download direto do APK. Versão web no GitHub Pages e APK da loja para Android."},
@@ -258,6 +261,7 @@ profile:{
 cats:{"Tienda de Apps":"Магазин приложений","Productividad":"Продуктивность","Seguridad":"Безопасность","Privacidad":"Приватность","Entretenimiento":"Развлечения","Plataformas":"Платформы"},
 groups:{"Móvil":"Мобильная","Desktop":"Десктоп","Web":"Веб","Backend":"Бэкенд","IA":"ИИ","Seguridad":"Безопасность","Web3":"Web3","Infra":"Инфра"},
 projects:{
+  "Libris":{t:"Читайте без отвлечений и слушайте книги офлайн",d:"Ридер электронных книг и документов для Android и Windows, который хранит библиотеку, цитаты и прогресс только на ваших устройствах. Превращает любую книгу в аудиокнигу офлайн-нейроголосами на 9 языках и синхронизирует телефон с ПК по локальному Wi-Fi, без облака. Скоро в Google Play и Microsoft Store."},
   "Enfoca":{t:"Блокирует отвлекающие приложения и защищает время концентрации",d:"Приложение в Google Play, которое блокирует отвлекающие приложения в реальном времени: быстрая блокировка одним касанием, профили по расписанию и строгий режим с защитой от обхода по отпечатку телефона. На 100 % локально: без аккаунтов, рекламы и подписок."},
   "SafeVault":{t:"Чувствительные фото распознаёт локальный ИИ и шифрует AES-256",d:"Приложение в Google Play анализирует галерею и камеру локальным ИИ (консенсус контуров), находит чувствительные изображения и хранит их зашифрованными в сейфах AES-256 с переносными копиями .svbk. Без облака и аккаунтов: ничего не покидает устройство."},
   "Sunsam Apps Store":{t:"Витрина всех моих приложений в одном магазине",d:"Собственный магазин приложений, собирающий все проекты разработчика: карточка каждого приложения с описанием, скриншотами и прямым скачиванием APK. Веб-версия на GitHub Pages и APK магазина для Android."},
@@ -329,6 +333,7 @@ profile:{
 cats:{"Tienda de Apps":"应用商店","Productividad":"生产力","Seguridad":"安全","Privacidad":"隐私","Entretenimiento":"娱乐","Plataformas":"平台"},
 groups:{"Móvil":"移动","Desktop":"桌面","Web":"Web","Backend":"后端","IA":"AI","Seguridad":"安全","Web3":"Web3","Infra":"基础设施"},
 projects:{
+  "Libris":{t:"无干扰阅读，离线畅听",d:"Android 与 Windows 的电子书和文档阅读器：书库、摘录和进度只保存在你的设备上。端内神经语音离线朗读 9 种语言，把任何书变成有声书，并通过局域 Wi-Fi 在手机与电脑间直接同步，无需云端。即将上架 Google Play 与 Microsoft Store。"},
   "Enfoca":{t:"屏蔽让你分心的应用，守护你的专注时间",d:"已上架 Google Play：实时拦截让你分心的应用，支持一键快速屏蔽、按时间段配置规则、防逃避的严格模式，并由手机指纹保护。完全本地运行：无账号、无广告、无订阅。"},
   "SafeVault":{t:"敏感照片由本地 AI 识别并以 AES-256 加密",d:"已上架 Google Play：端内 AI（回路共识）分析相册与相机，识别敏感图像并以 AES-256 加密存入保险库，支持便携 .svbk 备份。无云端、无账号：任何数据都不离开设备。"},
   "Sunsam Apps Store":{t:"我的所有应用，尽在一个商店",d:"自有应用商店，收录开发者的全部项目：每个应用一页，含简介、截图与 APK 直接下载。网页版部署于 GitHub Pages，并提供 Android 商店 APK。"},
@@ -400,6 +405,7 @@ profile:{
 cats:{"Tienda de Apps":"アプリストア","Productividad":"仕事効率化","Seguridad":"セキュリティ","Privacidad":"プライバシー","Entretenimiento":"エンタメ","Plataformas":"プラットフォーム"},
 groups:{"Móvil":"モバイル","Desktop":"デスクトップ","Web":"Web","Backend":"バックエンド","IA":"AI","Seguridad":"セキュリティ","Web3":"Web3","Infra":"インフラ"},
 projects:{
+  "Libris":{t:"集中して読む、オフラインで聴く",d:"AndroidとWindows向けの電子書籍・ドキュメントリーダー。ライブラリ、引用、読書進捗は自分のデバイスだけに保存されます。端末内のニューラル音声で9言語をオフラインで読み上げ、どんな本もオーディオブックに。ローカルWi-FiでスマホとPCを直接同期し、クラウドは不要。まもなくGoogle PlayとMicrosoft Storeで公開。"},
   "Enfoca":{t:"邪魔なアプリをブロックし、集中の時間を守る",d:"Google Play公開中。注意を散らすアプリをリアルタイムでブロック：ワンタップのクイックブロック、時間帯ごとのプロファイル、端末の指紋で守る回避防止の厳格モード。完全ローカル：アカウント・広告・サブスクなし。"},
   "SafeVault":{t:"センシティブな写真を端末内AIが検出し、AES-256で暗号化",d:"Google Play公開中。端末内AI（回路コンセンサス）がギャラリーとカメラを解析し、センシティブな画像を検出してAES-256で暗号化し、携帯可能な.svbkバックアップ付きのVaultに保管。クラウド不要・アカウント不要。"},
   "Sunsam Apps Store":{t:"すべてのアプリを一つのストアに",d:"開発者の全プロジェクトを集めた自作アプリストア。各アプリの紹介ページには説明・スクリーンショット・APKの直接ダウンロード。Web版はGitHub Pages、ストアAPKも提供。"},
@@ -471,6 +477,7 @@ profile:{
 cats:{"Tienda de Apps":"앱 스토어","Productividad":"생산성","Seguridad":"보안","Privacidad":"프라이버시","Entretenimiento":"엔터테인먼트","Plataformas":"플랫폼"},
 groups:{"Móvil":"모바일","Desktop":"데스크톱","Web":"웹","Backend":"백엔드","IA":"AI","Seguridad":"보안","Web3":"Web3","Infra":"인프라"},
 projects:{
+  "Libris":{t:"방해 없이 읽고, 오프라인으로 듣는 전자책 리더",d:"Android와 Windows용 전자책·문서 리더로, 서재와 인용, 진행 상황을 오직 내 기기에만 저장합니다. 온디바이스 신경망 음성으로 9개 언어를 오프라인으로 읽어 주며 어떤 책도 오디오북으로 만들고, 로컬 Wi-Fi로 휴대폰과 PC를 직접 동기화합니다. 곧 Google Play와 Microsoft Store에 출시."},
   "Enfoca":{t:"방해 앱을 차단해 집중 시간을 지켜주는 블로커",d:"Google Play 출시. 집중을 흐트러뜨리는 앱을 실시간으로 차단합니다: 원터치 퀵 블록, 시간대별 프로필, 휴대폰 지문으로 보호되는 회피 방지 엄격 모드. 100% 온디바이스: 계정도 광고도 구독도 없습니다."},
   "SafeVault":{t:"민감한 사진을 온디바이스 AI가 찾아 AES-256으로 암호화",d:"Google Play 출시. 온디바이스 AI(회로 합의)가 갤러리와 카메라를 분석해 민감한 이미지를 찾고 AES-256으로 암호화해 .svbk 휴대용 백업이 가능한 볼트에 보관. 클라우드도 계정도 없이 아무것도 기기를 떠나지 않습니다."},
   "Sunsam Apps Store":{t:"내 모든 앱을 하나의 스토어에서",d:"개발자의 모든 프로젝트를 모은 자체 앱 스토어. 앱마다 설명·스크린샷·APK 직접 다운로드가 있는 페이지를 제공합니다. GitHub Pages 웹 버전과 Android용 스토어 APK."},

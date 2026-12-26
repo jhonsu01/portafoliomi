@@ -52,6 +52,21 @@ const SKILLS = [
 
 const PROJECTS = [
   {
+    name: "Libris",
+    site: "https://serviciosconiabyjhonsu.com/libris/",
+    image: "img/libris.jpg",
+    category: "Productividad",
+    tagline: "Lee sin distracciones y escucha tus libros sin conexión",
+    description: "Lector de e-books y documentos para Android y Windows que guarda biblioteca, citas y progreso solo en tus dispositivos. Convierte cualquier libro en audiolibro con voces neuronales offline en 9 idiomas y sincroniza tu celular con tu PC por Wi-Fi local, sin nube. Próximamente en Google Play y Microsoft Store.",
+    tech: ["Kotlin", "Jetpack Compose", "Tauri", "Sherpa-ONNX"],
+    features: [
+      "EPUB, PDF, MD, TXT y cómics CBZ",
+      "Voces neuronales offline en 9 idiomas",
+      "Sincronización Wi-Fi LAN Android ↔ Windows",
+      "Citas, notas y diccionario flotante"
+    ]
+  },
+  {
     name: "Enfoca",
     play: "https://play.google.com/store/apps/details?id=com.jhonsu01.enfoca",
     site: "https://serviciosconiabyjhonsu.com/enfoca/",

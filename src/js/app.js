@@ -186,6 +186,8 @@
   PR.forEach(p => {
     const c = el('article','project reveal');
     const onerr = "this.onerror=null;this.parentNode.style.display='none'";
+    // Sin Play ni repo (p. ej. app aún no publicada) no hay enlace principal: "Ver más" ocupa su lugar
+    const primary = p.play || p.repo;
     c.innerHTML = `
       <div class="project-img">
         <span class="project-cat">${esc(trCat(p.category))}</span>
@@ -199,9 +201,9 @@
         <div class="project-links">
           ${p.play
             ? `<a class="project-link" href="${esc(p.play)}" target="_blank" rel="noopener">${esc(trUI('viewPlay','Ver en Play Store →'))}</a>`
-            : `<a class="project-link" href="${esc(p.repo)}" target="_blank" rel="noopener">${esc(trUI('viewGithub','Ver en GitHub →'))}</a>`}
+            : (p.repo ? `<a class="project-link" href="${esc(p.repo)}" target="_blank" rel="noopener">${esc(trUI('viewGithub','Ver en GitHub →'))}</a>` : '')}
           ${p.msstore ? `<a class="project-link" href="${esc(p.msstore)}" target="_blank" rel="noopener">${esc(trUI('msStore','Microsoft Store →'))}</a>` : ''}
-          ${p.site ? `<a class="project-link alt" href="${esc(p.site)}">${esc(trUI('more','Ver más →'))}</a>` : ''}
+          ${p.site ? `<a class="project-link${primary ? ' alt' : ''}" href="${esc(p.site)}">${esc(trUI('more','Ver más →'))}</a>` : ''}
         </div>
       </div>`;
     pg.appendChild(c);
