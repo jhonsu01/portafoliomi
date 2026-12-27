@@ -53,11 +53,13 @@ const SKILLS = [
 const PROJECTS = [
   {
     name: "Libris",
+    play: "https://play.google.com/store/apps/details?id=com.jhonsu01.libris",
+    msstore: "https://apps.microsoft.com/store/detail/9P6LNJ4VZG2J?cid=DevShareMCLPCS",
     site: "https://serviciosconiabyjhonsu.com/libris/",
     image: "img/libris.jpg",
     category: "Productividad",
     tagline: "Lee sin distracciones y escucha tus libros sin conexión",
-    description: "Lector de e-books y documentos para Android y Windows que guarda biblioteca, citas y progreso solo en tus dispositivos. Convierte cualquier libro en audiolibro con voces neuronales offline en 9 idiomas y sincroniza tu celular con tu PC por Wi-Fi local, sin nube. Próximamente en Google Play y Microsoft Store.",
+    description: "Lector de e-books y documentos para Android y Windows que guarda biblioteca, citas y progreso solo en tus dispositivos. Convierte cualquier libro en audiolibro con voces neuronales offline en 9 idiomas y sincroniza tu celular con tu PC por Wi-Fi local, sin nube. Disponible en Google Play y Microsoft Store.",
     tech: ["Kotlin", "Jetpack Compose", "Tauri", "Sherpa-ONNX"],
     features: [
       "EPUB, PDF, MD, TXT y cómics CBZ",
@@ -303,7 +305,7 @@ const PROJECTS = [
 ];
 
 const EXPERIENCE = [
-  { role: "Desarrollador Senior de Aplicaciones de IA", org: "Sunsam", period: "2026 — 8 meses", desc: "Desarrollo end-to-end de apps de IA con orquestación multiagente, integración de LLMs (Claude, GPT, GLM) y arquitecturas que separan procesos determinísticos de estocásticos." },
+  { role: "Desarrollador Senior de Aplicaciones de IA", org: "Sunsam", period: "2026 — 1 año", desc: "Desarrollo end-to-end de apps de IA con orquestación multiagente, integración de LLMs (Claude, GPT, GLM) y arquitecturas que separan procesos determinísticos de estocásticos." },
   { role: "Operador Bursátil de Opciones", org: "tastytrade", period: "2025–2026", desc: "Trading de opciones sobre acciones tecnológicas con análisis de volatilidad implícita y gestión de riesgo." },
   { role: "Analista de Protocolos DeFi", org: "DeFi / Web 3.0", period: "2020–2024", desc: "Análisis de protocolos descentralizados, yield farming y airdrops con gestión de cartera en el ecosistema Web3." },
   { role: "Creador de Contenido Tecnológico", org: "YouTube", period: "2016 — Actualidad", desc: "Más de 10 años produciendo contenido educativo sobre criptografía, blockchain, IA y tecnologías emergentes." },

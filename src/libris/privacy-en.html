@@ -71,7 +71,7 @@ footer{border-top:1px solid var(--borde);padding:24px;text-align:center;color:va
     Package identifier: <code>com.jhonsu01.libris</code><br>
     Data Controller / Developer: <strong>Jhon Supelano</strong><br>
     Contact email: <strong>jaiverbot77@gmail.com</strong><br>
-    Last updated: <strong>December 26, 2026</strong>
+    Last updated: <strong>December 27, 2026</strong>
   </p>
 </header>
 
@@ -115,14 +115,14 @@ footer{border-top:1px solid var(--borde);padding:24px;text-align:center;color:va
   <li><strong>Download of offline neural voice packs:</strong> when you tap <em>Download</em> on a voice within Settings, the app downloads the model file from the configured official public repositories (for example, Hugging Face / GitHub Releases) in order to run it later 100 % locally. No personal data or book content is sent during the download.</li>
   <li><strong>Integrated floating dictionary:</strong> when you select a word or phrase and choose to look up its definition in the integrated floating panel, the web viewer queries the selected term on the search/translation web service you choose (for example, Google Search / Google Translate) to show you the definition inside the app. That query is subject to the privacy policy of the web provider consulted. Libris only sends the term you selected to search for and <strong>never sends the rest of your book or your library</strong>.</li>
   <li><strong>Local Wi-Fi LAN sync (Android ↔ Windows):</strong> if you enable local sync, Libris listens for and discovers devices only within your private local Wi-Fi network (RFC 1918 private addresses) through local UDP/HTTP and requires your confirmation with a 6-digit code. Data travels directly from your phone to your PC without going through the internet or intermediary servers.</li>
-  <li><strong>Google Play in-app purchases (Android):</strong> if you decide to purchase <strong>Libris Pro</strong> (one-time lifetime payment), the transaction is processed exclusively by <strong>Google Play Billing</strong>. Libris does not receive or store banking data, card numbers, or financial information; it only receives purchase-status confirmation from Google Play in order to enable the Pro plan.</li>
+  <li><strong>In-app purchases from the app stores:</strong> if you decide to purchase <strong>Libris Pro</strong> (one-time lifetime payment), the transaction is processed exclusively by the corresponding store: <strong>Google Play Billing</strong> on Android or the <strong>Microsoft Store</strong> on Windows. Libris does not receive or store banking data, card numbers, or financial information; it only receives purchase-status confirmation from the store in order to enable the Pro plan.</li>
 </ol>
 
 <h2 id="permissions">4. Device permissions</h2>
 <p>Libris requests only the minimum permissions strictly necessary for its features:</p>
 <ul>
   <li><strong>Access to files selected by the user (Storage Access Framework on Android / native picker on Windows):</strong> used only to import the books or cover images you select. Libris does not scan your personal files without your action.</li>
-  <li><strong>Network / Wi-Fi access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>):</strong> used exclusively for the voluntary download of voice packs, the integrated floating dictionary, purchase validation in Google Play, and direct sync over the local Wi-Fi LAN.</li>
+  <li><strong>Network / Wi-Fi access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>):</strong> used exclusively for the voluntary download of voice packs, the integrated floating dictionary, purchase validation in Google Play and the Microsoft Store, and direct sync over the local Wi-Fi LAN.</li>
   <li><strong>Media playback foreground service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>) and notifications (optional):</strong> allows read-aloud playback to continue with media controls while the screen is off or you are using another app.</li>
   <li><strong>Keep screen on (<code>WAKE_LOCK</code> / <code>FLAG_KEEP_SCREEN_ON</code>):</strong> used when you enable the option to prevent the screen from locking while reading or while voice playback is active.</li>
 </ul>

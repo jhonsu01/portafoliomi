@@ -45,7 +45,7 @@ profile:{
 cats:{"Tienda de Apps":"App Store","Productividad":"Productivity","Seguridad":"Security","Privacidad":"Privacy","Entretenimiento":"Entertainment","Plataformas":"Platforms"},
 groups:{"Móvil":"Mobile","Desktop":"Desktop","Web":"Web","Backend":"Backend","IA":"AI","Seguridad":"Security","Web3":"Web3","Infra":"Infra"},
 projects:{
-  "Libris":{t:"Read without distractions and listen to your books offline",d:"E-book and document reader for Android and Windows that keeps your library, quotes and progress only on your devices. Turns any book into an audiobook with offline neural voices in 9 languages and syncs your phone with your PC over local Wi-Fi, no cloud. Coming soon to Google Play and the Microsoft Store."},
+  "Libris":{t:"Read without distractions and listen to your books offline",d:"E-book and document reader for Android and Windows that keeps your library, quotes and progress only on your devices. Turns any book into an audiobook with offline neural voices in 9 languages and syncs your phone with your PC over local Wi-Fi, no cloud. Now available on Google Play and the Microsoft Store."},
   "Enfoca":{t:"Block the apps that distract you and protect your focus time",d:"App on Google Play that blocks distracting apps in real time: one-tap Quick Block, schedule-based profiles and an anti-evasion Strict Mode protected by your phone's fingerprint. 100% local: no accounts, no ads, no subscriptions."},
   "SafeVault":{t:"Sensitive photos, detected by on-device AI and encrypted with AES-256",d:"App on Google Play that scans your gallery and camera with on-device AI (circuit consensus), detects sensitive images and stores them encrypted in AES-256 vaults with portable .svbk backups. No cloud, no accounts: nothing leaves your device."},
   "Sunsam Apps Store":{t:"The showcase of all my applications, in one store",d:"Own app store compiling every project by the developer: a page per app with description, screenshots and direct APK download. Web version deployed on GitHub Pages plus a store APK for Android."},
@@ -63,10 +63,10 @@ projects:{
   "ReciclajeApp":{t:"Complete offline management for recycling centers",d:"Offline-first management system for recycling centers. A desktop component acts as local server and admin panel, Android apps as customer and weighing-station interfaces, and an Android TV app as the public queue board."}
 },
 exp:[
-  {r:"Senior AI Applications Developer",d:"End-to-end development of AI apps with multi-agent orchestration, LLM integration (Claude, GPT, GLM) and architectures separating deterministic from stochastic processes."},
+  {r:"Senior AI Applications Developer",p:"2026 — 1 year",d:"End-to-end development of AI apps with multi-agent orchestration, LLM integration (Claude, GPT, GLM) and architectures separating deterministic from stochastic processes."},
   {r:"Options Trader",d:"Options trading on tech stocks with implied-volatility analysis and risk management."},
   {r:"DeFi Protocol Analyst",d:"Analysis of decentralized protocols, yield farming and airdrops with portfolio management in the Web3 ecosystem."},
-  {r:"Tech Content Creator",d:"Over 10 years producing educational content about cryptography, blockchain, AI and emerging technologies."},
+  {r:"Tech Content Creator",p:"2016 — Present",d:"Over 10 years producing educational content about cryptography, blockchain, AI and emerging technologies."},
   {r:"Independent Crypto Trader",d:"Spot trading and market analysis across multiple cryptocurrency pairs."},
   {r:"WordPress Web Developer",d:"LMS platform on WordPress with custom PHP and MySQL features."},
   {r:"Smart Contracts Developer",d:"Development and deployment of ERC-20 smart contracts on the Ethereum blockchain."},
@@ -117,7 +117,7 @@ profile:{
 cats:{"Tienda de Apps":"Boutique d'apps","Productividad":"Productivité","Seguridad":"Sécurité","Privacidad":"Confidentialité","Entretenimiento":"Divertissement","Plataformas":"Plateformes"},
 groups:{"Móvil":"Mobile","Desktop":"Desktop","Web":"Web","Backend":"Backend","IA":"IA","Seguridad":"Sécurité","Web3":"Web3","Infra":"Infra"},
 projects:{
-  "Libris":{t:"Lisez sans distractions et écoutez vos livres hors ligne",d:"Lecteur de livres numériques et de documents pour Android et Windows qui garde votre bibliothèque, vos citations et votre progression uniquement sur vos appareils. Transforme n'importe quel livre en livre audio grâce à des voix neuronales hors ligne en 9 langues et synchronise votre téléphone avec votre PC via le Wi-Fi local, sans cloud. Bientôt sur Google Play et le Microsoft Store."},
+  "Libris":{t:"Lisez sans distractions et écoutez vos livres hors ligne",d:"Lecteur de livres numériques et de documents pour Android et Windows qui garde votre bibliothèque, vos citations et votre progression uniquement sur vos appareils. Transforme n'importe quel livre en livre audio grâce à des voix neuronales hors ligne en 9 langues et synchronise votre téléphone avec votre PC via le Wi-Fi local, sans cloud. Désormais disponible sur Google Play et le Microsoft Store."},
   "Enfoca":{t:"Bloquez les apps qui vous distraient et protégez votre temps de concentration",d:"App sur Google Play qui bloque en temps réel les applications distrayantes : blocage rapide en un geste, profils par horaire et Mode Strict anti-contournement protégé par l'empreinte du téléphone. 100 % local : pas de compte, pas de publicité, pas d'abonnement."},
   "SafeVault":{t:"Photos sensibles détectées par une IA locale et chiffrées en AES-256",d:"App sur Google Play qui analyse la galerie et l'appareil photo avec une IA locale (consensus de circuits), détecte les images sensibles et les stocke chiffrées dans des coffres AES-256 avec sauvegardes .svbk portables. Sans cloud, sans compte : rien ne quitte l'appareil."},
   "Sunsam Apps Store":{t:"La vitrine de toutes mes applications, en une seule boutique",d:"Boutique d'applications personnelle qui recueille tous les projets du développeur : une fiche par app avec description, captures et téléchargement direct de l'APK. Version web sur GitHub Pages et APK de la boutique pour Android."},
@@ -135,10 +135,10 @@ projects:{
   "ReciclajeApp":{t:"Gestion complète et hors ligne des centres de recyclage",d:"Système offline-first de gestion de centres de recyclage. Un composant desktop sert de serveur local et de panneau admin, des apps Android d'interfaces client et stations de pesée, et une app Android TV d'affichage public de la file."}
 },
 exp:[
-  {r:"Développeur senior d'applications IA",d:"Développement de bout en bout d'applications IA avec orchestration multi-agents, intégration de LLM (Claude, GPT, GLM) et architectures séparant processus déterministes et stochastiques."},
+  {r:"Développeur senior d'applications IA",p:"2026 — 1 an",d:"Développement de bout en bout d'applications IA avec orchestration multi-agents, intégration de LLM (Claude, GPT, GLM) et architectures séparant processus déterministes et stochastiques."},
   {r:"Trader d'options",d:"Trading d'options sur actions tech avec analyse de volatilité implicite et gestion du risque."},
   {r:"Analyste de protocoles DeFi",d:"Analyse de protocoles décentralisés, yield farming et airdrops avec gestion de portefeuille dans l'écosystème Web3."},
-  {r:"Créateur de contenu tech",d:"Plus de 10 ans de contenu éducatif sur la cryptographie, la blockchain, l'IA et les technologies émergentes."},
+  {r:"Créateur de contenu tech",p:"2016 — Aujourd'hui",d:"Plus de 10 ans de contenu éducatif sur la cryptographie, la blockchain, l'IA et les technologies émergentes."},
   {r:"Trader indépendant de cryptoactifs",d:"Trading spot et analyse de marché sur plusieurs paires de cryptomonnaies."},
   {r:"Développeur web WordPress",d:"Plateforme LMS sur WordPress avec fonctionnalités personnalisées en PHP et MySQL."},
   {r:"Développeur de smart contracts",d:"Développement et déploiement de contrats intelligents ERC-20 sur la blockchain Ethereum."},
@@ -189,7 +189,7 @@ profile:{
 cats:{"Tienda de Apps":"Loja de Apps","Productividad":"Produtividade","Seguridad":"Segurança","Privacidad":"Privacidade","Entretenimiento":"Entretenimento","Plataformas":"Plataformas"},
 groups:{"Móvil":"Móvel","Desktop":"Desktop","Web":"Web","Backend":"Backend","IA":"IA","Segurança":"Segurança","Web3":"Web3","Infra":"Infra"},
 projects:{
-  "Libris":{t:"Leia sem distrações e ouça seus livros sem conexão",d:"Leitor de e-books e documentos para Android e Windows que guarda sua biblioteca, citações e progresso apenas nos seus dispositivos. Transforma qualquer livro em audiobook com vozes neurais offline em 9 idiomas e sincroniza seu celular com o PC pela rede Wi-Fi local, sem nuvem. Em breve no Google Play e na Microsoft Store."},
+  "Libris":{t:"Leia sem distrações e ouça seus livros sem conexão",d:"Leitor de e-books e documentos para Android e Windows que guarda sua biblioteca, citações e progresso apenas nos seus dispositivos. Transforma qualquer livro em audiobook com vozes neurais offline em 9 idiomas e sincroniza seu celular com o PC pela rede Wi-Fi local, sem nuvem. Já disponível no Google Play e na Microsoft Store."},
   "Enfoca":{t:"Bloqueie os apps que distraem você e proteja seu tempo de foco",d:"App no Google Play que bloqueia aplicativos que distraem em tempo real: bloqueio rápido com um toque, perfis por horário e Modo Estrito anti-evasão protegido pela digital do telefone. 100% local: sem contas, sem anúncios e sem assinaturas."},
   "SafeVault":{t:"Fotos sensíveis detectadas por IA local e criptografadas com AES-256",d:"App no Google Play que analisa galeria e câmera com IA local (consenso de circuitos), detecta imagens sensíveis e as guarda criptografadas em vaults AES-256 com backups .svbk portáteis. Sem nuvem, sem contas: nada sai do dispositivo."},
   "Sunsam Apps Store":{t:"A vitrine de todos os meus aplicativos, em uma só loja",d:"Loja de aplicativos própria que reúne todos os projetos do desenvolvedor: uma ficha por app com descrição, capturas e download direto do APK. Versão web no GitHub Pages e APK da loja para Android."},
@@ -207,10 +207,10 @@ projects:{
   "ReciclajeApp":{t:"Gestão completa e offline de centros de reciclagem",d:"Sistema offline-first de gestão de centros de reciclagem. Componente desktop como servidor local e painel admin, apps Android como interfaces de cliente e estações de pesagem, e um app Android TV como painel público da fila."}
 },
 exp:[
-  {r:"Desenvolvedor Sênior de Aplicações de IA",d:"Desenvolvimento end-to-end de apps de IA com orquestração multiagente, integração de LLMs (Claude, GPT, GLM) e arquiteturas que separam processos determinísticos de estocásticos."},
+  {r:"Desenvolvedor Sênior de Aplicações de IA",p:"2026 — 1 ano",d:"Desenvolvimento end-to-end de apps de IA com orquestração multiagente, integração de LLMs (Claude, GPT, GLM) e arquiteturas que separam processos determinísticos de estocásticos."},
   {r:"Operador de Opções",d:"Trading de opções sobre ações de tecnologia com análise de volatilidade implícita e gestão de risco."},
   {r:"Analista de Protocolos DeFi",d:"Análise de protocolos descentralizados, yield farming e airdrops com gestão de carteira no ecossistema Web3."},
-  {r:"Criador de Conteúdo Tecnológico",d:"Mais de 10 anos produzindo conteúdo educativo sobre criptografia, blockchain, IA e tecnologias emergentes."},
+  {r:"Criador de Conteúdo Tecnológico",p:"2016 — Atualmente",d:"Mais de 10 anos produzindo conteúdo educativo sobre criptografia, blockchain, IA e tecnologias emergentes."},
   {r:"Trader Independente de Criptoativos",d:"Trading spot e análise de mercado em múltiplos pares de criptomoedas."},
   {r:"Desenvolvedor Web WordPress",d:"Plataforma LMS sobre WordPress com funcionalidades personalizadas em PHP e MySQL."},
   {r:"Desenvolvedor de Smart Contracts",d:"Desenvolvimento e implantação de contratos inteligentes ERC-20 na blockchain Ethereum."},
@@ -261,7 +261,7 @@ profile:{
 cats:{"Tienda de Apps":"Магазин приложений","Productividad":"Продуктивность","Seguridad":"Безопасность","Privacidad":"Приватность","Entretenimiento":"Развлечения","Plataformas":"Платформы"},
 groups:{"Móvil":"Мобильная","Desktop":"Десктоп","Web":"Веб","Backend":"Бэкенд","IA":"ИИ","Seguridad":"Безопасность","Web3":"Web3","Infra":"Инфра"},
 projects:{
-  "Libris":{t:"Читайте без отвлечений и слушайте книги офлайн",d:"Ридер электронных книг и документов для Android и Windows, который хранит библиотеку, цитаты и прогресс только на ваших устройствах. Превращает любую книгу в аудиокнигу офлайн-нейроголосами на 9 языках и синхронизирует телефон с ПК по локальному Wi-Fi, без облака. Скоро в Google Play и Microsoft Store."},
+  "Libris":{t:"Читайте без отвлечений и слушайте книги офлайн",d:"Ридер электронных книг и документов для Android и Windows, который хранит библиотеку, цитаты и прогресс только на ваших устройствах. Превращает любую книгу в аудиокнигу офлайн-нейроголосами на 9 языках и синхронизирует телефон с ПК по локальному Wi-Fi, без облака. Уже доступно в Google Play и Microsoft Store."},
   "Enfoca":{t:"Блокирует отвлекающие приложения и защищает время концентрации",d:"Приложение в Google Play, которое блокирует отвлекающие приложения в реальном времени: быстрая блокировка одним касанием, профили по расписанию и строгий режим с защитой от обхода по отпечатку телефона. На 100 % локально: без аккаунтов, рекламы и подписок."},
   "SafeVault":{t:"Чувствительные фото распознаёт локальный ИИ и шифрует AES-256",d:"Приложение в Google Play анализирует галерею и камеру локальным ИИ (консенсус контуров), находит чувствительные изображения и хранит их зашифрованными в сейфах AES-256 с переносными копиями .svbk. Без облака и аккаунтов: ничего не покидает устройство."},
   "Sunsam Apps Store":{t:"Витрина всех моих приложений в одном магазине",d:"Собственный магазин приложений, собирающий все проекты разработчика: карточка каждого приложения с описанием, скриншотами и прямым скачиванием APK. Веб-версия на GitHub Pages и APK магазина для Android."},
@@ -279,10 +279,10 @@ projects:{
   "ReciclajeApp":{t:"Полное офлайн-управление пунктами приёма вторсырья",d:"Offline-first система управления пунктами переработки. Десктоп-компонент — локальный сервер и админка, Android-приложения — интерфейсы клиентов и весовых, Android TV — публичное табло очереди."}
 },
 exp:[
-  {r:"Senior-разработчик ИИ-приложений",d:"Сквозная разработка ИИ-приложений: мультиагентная оркестрация, интеграция LLM (Claude, GPT, GLM), архитектуры с разделением детерминированных и стохастических процессов."},
+  {r:"Senior-разработчик ИИ-приложений",p:"2026 — 1 год",d:"Сквозная разработка ИИ-приложений: мультиагентная оркестрация, интеграция LLM (Claude, GPT, GLM), архитектуры с разделением детерминированных и стохастических процессов."},
   {r:"Трейдер опционов",d:"Торговля опционами на технологические акции с анализом подразумеваемой волатильности и управлением риском."},
   {r:"Аналитик DeFi-протоколов",d:"Анализ децентрализованных протоколов, yield farming и эйрдропов с управлением портфелем в Web3."},
-  {r:"Техноблогер",d:"Более 10 лет образовательного контента о криптографии, блокчейне, ИИ и новых технологиях."},
+  {r:"Техноблогер",p:"2016 — настоящее время",d:"Более 10 лет образовательного контента о криптографии, блокчейне, ИИ и новых технологиях."},
   {r:"Независимый криптотрейдер",d:"Спот-трейдинг и анализ рынка по нескольким криптопарам."},
   {r:"WordPress-разработчик",d:"LMS-платформа на WordPress с кастомным PHP и MySQL."},
   {r:"Разработчик смарт-контрактов",d:"Разработка и развёртывание смарт-контрактов ERC-20 в блокчейне Ethereum."},
@@ -333,7 +333,7 @@ profile:{
 cats:{"Tienda de Apps":"应用商店","Productividad":"生产力","Seguridad":"安全","Privacidad":"隐私","Entretenimiento":"娱乐","Plataformas":"平台"},
 groups:{"Móvil":"移动","Desktop":"桌面","Web":"Web","Backend":"后端","IA":"AI","Seguridad":"安全","Web3":"Web3","Infra":"基础设施"},
 projects:{
-  "Libris":{t:"无干扰阅读，离线畅听",d:"Android 与 Windows 的电子书和文档阅读器：书库、摘录和进度只保存在你的设备上。端内神经语音离线朗读 9 种语言，把任何书变成有声书，并通过局域 Wi-Fi 在手机与电脑间直接同步，无需云端。即将上架 Google Play 与 Microsoft Store。"},
+  "Libris":{t:"无干扰阅读，离线畅听",d:"Android 与 Windows 的电子书和文档阅读器：书库、摘录和进度只保存在你的设备上。端内神经语音离线朗读 9 种语言，把任何书变成有声书，并通过局域 Wi-Fi 在手机与电脑间直接同步，无需云端。现已上架 Google Play 与 Microsoft Store。"},
   "Enfoca":{t:"屏蔽让你分心的应用，守护你的专注时间",d:"已上架 Google Play：实时拦截让你分心的应用，支持一键快速屏蔽、按时间段配置规则、防逃避的严格模式，并由手机指纹保护。完全本地运行：无账号、无广告、无订阅。"},
   "SafeVault":{t:"敏感照片由本地 AI 识别并以 AES-256 加密",d:"已上架 Google Play：端内 AI（回路共识）分析相册与相机，识别敏感图像并以 AES-256 加密存入保险库，支持便携 .svbk 备份。无云端、无账号：任何数据都不离开设备。"},
   "Sunsam Apps Store":{t:"我的所有应用，尽在一个商店",d:"自有应用商店，收录开发者的全部项目：每个应用一页，含简介、截图与 APK 直接下载。网页版部署于 GitHub Pages，并提供 Android 商店 APK。"},
@@ -351,10 +351,10 @@ projects:{
   "ReciclajeApp":{t:"回收站的完整离线管理",d:"离线优先的回收中心管理系统。桌面端作为本地服务器与管理面板，Android 应用作为客户端与称重台界面，Android TV 应用作为公共排队看板。"}
 },
 exp:[
-  {r:"高级 AI 应用开发者",d:"端到端开发 AI 应用：多智能体编排、LLM 集成（Claude、GPT、GLM），以及确定性与随机性过程分离的架构。"},
+  {r:"高级 AI 应用开发者",p:"2026 — 1 年",d:"端到端开发 AI 应用：多智能体编排、LLM 集成（Claude、GPT、GLM），以及确定性与随机性过程分离的架构。"},
   {r:"期权交易员",d:"科技股期权交易，含隐含波动率分析与风险管理。"},
   {r:"DeFi 协议分析师",d:"分析去中心化协议、收益耕作与空投，并在 Web3 生态中管理投资组合。"},
-  {r:"科技内容创作者",d:"十余年制作关于密码学、区块链、AI 与新兴技术的教育内容。"},
+  {r:"科技内容创作者",p:"2016 — 至今",d:"十余年制作关于密码学、区块链、AI 与新兴技术的教育内容。"},
   {r:"独立加密货币交易员",d:"多个加密货币交易对的现货交易与市场分析。"},
   {r:"WordPress 网站开发者",d:"基于 WordPress 的 LMS 平台，含定制 PHP 与 MySQL 功能。"},
   {r:"智能合约开发者",d:"在以太坊区块链上开发并部署 ERC-20 智能合约。"},
@@ -405,7 +405,7 @@ profile:{
 cats:{"Tienda de Apps":"アプリストア","Productividad":"仕事効率化","Seguridad":"セキュリティ","Privacidad":"プライバシー","Entretenimiento":"エンタメ","Plataformas":"プラットフォーム"},
 groups:{"Móvil":"モバイル","Desktop":"デスクトップ","Web":"Web","Backend":"バックエンド","IA":"AI","Seguridad":"セキュリティ","Web3":"Web3","Infra":"インフラ"},
 projects:{
-  "Libris":{t:"集中して読む、オフラインで聴く",d:"AndroidとWindows向けの電子書籍・ドキュメントリーダー。ライブラリ、引用、読書進捗は自分のデバイスだけに保存されます。端末内のニューラル音声で9言語をオフラインで読み上げ、どんな本もオーディオブックに。ローカルWi-FiでスマホとPCを直接同期し、クラウドは不要。まもなくGoogle PlayとMicrosoft Storeで公開。"},
+  "Libris":{t:"集中して読む、オフラインで聴く",d:"AndroidとWindows向けの電子書籍・ドキュメントリーダー。ライブラリ、引用、読書進捗は自分のデバイスだけに保存されます。端末内のニューラル音声で9言語をオフラインで読み上げ、どんな本もオーディオブックに。ローカルWi-FiでスマホとPCを直接同期し、クラウドは不要。Google PlayとMicrosoft Storeで公開中。"},
   "Enfoca":{t:"邪魔なアプリをブロックし、集中の時間を守る",d:"Google Play公開中。注意を散らすアプリをリアルタイムでブロック：ワンタップのクイックブロック、時間帯ごとのプロファイル、端末の指紋で守る回避防止の厳格モード。完全ローカル：アカウント・広告・サブスクなし。"},
   "SafeVault":{t:"センシティブな写真を端末内AIが検出し、AES-256で暗号化",d:"Google Play公開中。端末内AI（回路コンセンサス）がギャラリーとカメラを解析し、センシティブな画像を検出してAES-256で暗号化し、携帯可能な.svbkバックアップ付きのVaultに保管。クラウド不要・アカウント不要。"},
   "Sunsam Apps Store":{t:"すべてのアプリを一つのストアに",d:"開発者の全プロジェクトを集めた自作アプリストア。各アプリの紹介ページには説明・スクリーンショット・APKの直接ダウンロード。Web版はGitHub Pages、ストアAPKも提供。"},
@@ -423,10 +423,10 @@ projects:{
   "ReciclajeApp":{t:"リサイクルセンター向けオフライン完結の管理システム",d:"オフラインファーストのリサイクルセンター管理。デスクトップがローカルサーバー兼管理パネル、Androidが客側・計量ステーションのインターフェース、Android TVが公開順番ボード。"}
 },
 exp:[
-  {r:"シニアAIアプリケーション開発者",d:"マルチエージェントオーケストレーション、LLM統合（Claude・GPT・GLM）、決定論的/確率的プロセス分離アーキテクチャによるAIアプリのエンドツーエンド開発。"},
+  {r:"シニアAIアプリケーション開発者",p:"2026 — 1年",d:"マルチエージェントオーケストレーション、LLM統合（Claude・GPT・GLM）、決定論的/確率的プロセス分離アーキテクチャによるAIアプリのエンドツーエンド開発。"},
   {r:"オプショントレーダー",d:"テック株のオプション取引。インプライドボラティリティ分析とリスク管理。"},
   {r:"DeFiプロトコルアナリスト",d:"分散型プロトコル、Yield Farming、エアドロップの分析とWeb3エコシステムでのポートフォリオ管理。"},
-  {r:"テックコンテンツクリエイター",d:"10年以上にわたり暗号・ブロックチェーン・AI・新技術に関する教育コンテンツを制作。"},
+  {r:"テックコンテンツクリエイター",p:"2016 — 現在",d:"10年以上にわたり暗号・ブロックチェーン・AI・新技術に関する教育コンテンツを制作。"},
   {r:"独立暗号資産トレーダー",d:"複数の暗号通貨ペアでのスポット取引と市場分析。"},
   {r:"WordPressウェブ開発者",d:"PHPとMySQLのカスタム機能を備えたWordPressのLMSプラットフォーム。"},
   {r:"スマートコントラクト開発者",d:"Ethereumブロックチェーン上でのERC-20スマートコントラクトの開発とデプロイ。"},
@@ -477,7 +477,7 @@ profile:{
 cats:{"Tienda de Apps":"앱 스토어","Productividad":"생산성","Seguridad":"보안","Privacidad":"프라이버시","Entretenimiento":"엔터테인먼트","Plataformas":"플랫폼"},
 groups:{"Móvil":"모바일","Desktop":"데스크톱","Web":"웹","Backend":"백엔드","IA":"AI","Seguridad":"보안","Web3":"Web3","Infra":"인프라"},
 projects:{
-  "Libris":{t:"방해 없이 읽고, 오프라인으로 듣는 전자책 리더",d:"Android와 Windows용 전자책·문서 리더로, 서재와 인용, 진행 상황을 오직 내 기기에만 저장합니다. 온디바이스 신경망 음성으로 9개 언어를 오프라인으로 읽어 주며 어떤 책도 오디오북으로 만들고, 로컬 Wi-Fi로 휴대폰과 PC를 직접 동기화합니다. 곧 Google Play와 Microsoft Store에 출시."},
+  "Libris":{t:"방해 없이 읽고, 오프라인으로 듣는 전자책 리더",d:"Android와 Windows용 전자책·문서 리더로, 서재와 인용, 진행 상황을 오직 내 기기에만 저장합니다. 온디바이스 신경망 음성으로 9개 언어를 오프라인으로 읽어 주며 어떤 책도 오디오북으로 만들고, 로컬 Wi-Fi로 휴대폰과 PC를 직접 동기화합니다. 현재 Google Play와 Microsoft Store에서 이용할 수 있습니다."},
   "Enfoca":{t:"방해 앱을 차단해 집중 시간을 지켜주는 블로커",d:"Google Play 출시. 집중을 흐트러뜨리는 앱을 실시간으로 차단합니다: 원터치 퀵 블록, 시간대별 프로필, 휴대폰 지문으로 보호되는 회피 방지 엄격 모드. 100% 온디바이스: 계정도 광고도 구독도 없습니다."},
   "SafeVault":{t:"민감한 사진을 온디바이스 AI가 찾아 AES-256으로 암호화",d:"Google Play 출시. 온디바이스 AI(회로 합의)가 갤러리와 카메라를 분석해 민감한 이미지를 찾고 AES-256으로 암호화해 .svbk 휴대용 백업이 가능한 볼트에 보관. 클라우드도 계정도 없이 아무것도 기기를 떠나지 않습니다."},
   "Sunsam Apps Store":{t:"내 모든 앱을 하나의 스토어에서",d:"개발자의 모든 프로젝트를 모은 자체 앱 스토어. 앱마다 설명·스크린샷·APK 직접 다운로드가 있는 페이지를 제공합니다. GitHub Pages 웹 버전과 Android용 스토어 APK."},
@@ -495,10 +495,10 @@ projects:{
   "ReciclajeApp":{t:"재활용 센터를 위한 완전한 오프라인 관리",d:"오프라인 우선 재활용 센터 관리 시스템. 데스크톱은 로컬 서버 겸 관리 패널, Android 앱은 고객·계량대 인터페이스, Android TV 앱은 공개 대기열 보드입니다."}
 },
 exp:[
-  {r:"시니어 AI 애플리케이션 개발자",d:"멀티 에이전트 오케스트레이션, LLM 통합(Claude, GPT, GLM), 결정론적/확률적 프로세스 분리 아키텍처로 AI 앱을 엔드투엔드 개발."},
+  {r:"시니어 AI 애플리케이션 개발자",p:"2026 — 1년",d:"멀티 에이전트 오케스트레이션, LLM 통합(Claude, GPT, GLM), 결정론적/확률적 프로세스 분리 아키텍처로 AI 앱을 엔드투엔드 개발."},
   {r:"옵션 트레이더",d:"내재변동성 분석과 리스크 관리를 활용한 기술주 옵션 매매."},
   {r:"DeFi 프로토콜 애널리스트",d:"탈중앙 프로토콜, Yield Farming, 에어드랍 분석과 Web3 생태계 포트폴리오 관리."},
-  {r:"테크 콘텐츠 크리에이터",d:"10년 이상 암호학·블록체인·AI·신흥 기술에 대한 교육 콘텐츠 제작."},
+  {r:"테크 콘텐츠 크리에이터",p:"2016 — 현재",d:"10년 이상 암호학·블록체인·AI·신흥 기술에 대한 교육 콘텐츠 제작."},
   {r:"독립 크립토 트레이더",d:"여러 암호화폐 페어의 현물 매매와 시장 분석."},
   {r:"WordPress 웹 개발자",d:"PHP와 MySQL 커스텀 기능을 갖춘 WordPress LMS 플랫폼."},
   {r:"스마트 컨트랙트 개발자",d:"Ethereum 블록체인에서 ERC-20 스마트 컨트랙트 개발 및 배포."},

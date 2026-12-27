@@ -213,7 +213,7 @@
   const tl = $('#timeline');
   EX.forEach((e,i) => tl.appendChild(el('div','tl-item reveal',
     `<div class="tl-role">${esc(trEx(i,'r',e.role))}</div>
-     <div class="tl-org">${esc(e.org)} · <span class="tl-period">${esc(e.period)}</span></div>
+     <div class="tl-org">${esc(e.org)} · <span class="tl-period">${esc(trEx(i,'p',e.period))}</span></div>
      <div class="tl-desc">${esc(trEx(i,'d',e.desc))}</div>`)));
 
   /* ---------- Estudios (timeline académica) ---------- */

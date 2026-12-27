@@ -71,7 +71,7 @@ footer{border-top:1px solid var(--borde);padding:24px;text-align:center;color:va
     Identificador de paquete: <code>com.jhonsu01.libris</code><br>
     Responsable / Desarrollador: <strong>Jhon Supelano</strong><br>
     Correo de contacto: <strong>jaiverbot77@gmail.com</strong><br>
-    Última actualización: <strong>26 de diciembre de 2026</strong>
+    Última actualización: <strong>27 de diciembre de 2026</strong>
   </p>
 </header>
 
@@ -115,14 +115,14 @@ footer{border-top:1px solid var(--borde);padding:24px;text-align:center;color:va
   <li><strong>Descarga de paquetes de voz neuronal offline:</strong> cuando pulsas <em>Descargar</em> en una voz dentro de Ajustes, la app descarga el archivo del modelo desde los repositorios públicos oficiales configurados (por ejemplo, Hugging Face / GitHub Releases) para ejecutarlo posteriormente de forma 100 % local. No se envían datos personales ni contenido de tus libros durante la descarga.</li>
   <li><strong>Diccionario flotante integrado:</strong> cuando seleccionas una palabra o frase y eliges buscar su definición en el panel flotante integrado, el visor web consulta el término seleccionado en el servicio web de búsqueda/traducción elegido por ti (por ejemplo, Google Search / Google Translate) para mostrarte la definición dentro de la app. Esa consulta está sujeta a la política de privacidad del proveedor web consultado. Libris solo envía el término que tú seleccionaste para buscar y <strong>nunca envía el resto de tu libro ni tu biblioteca</strong>.</li>
   <li><strong>Sincronización Wi-Fi LAN local (Android ↔ Windows):</strong> si activas la sincronización local, Libris escucha y descubre dispositivos únicamente dentro de tu red Wi-Fi privada local (direcciones IP privadas RFC 1918) mediante UDP/HTTP local y requiere tu confirmación con un código de 6 dígitos. Los datos viajan directamente de tu teléfono a tu PC sin pasar por internet ni por servidores intermedios.</li>
-  <li><strong>Compras integradas en Google Play (Android):</strong> si decides adquirir <strong>Libris Pro</strong> (pago único vitalicio), la transacción es procesada exclusivamente por <strong>Google Play Billing</strong>. Libris no recibe ni almacena datos bancarios, números de tarjeta ni información financiera; únicamente recibe de Google Play la confirmación del estado de compra para habilitar el plan Pro.</li>
+  <li><strong>Compras integradas en las tiendas de aplicaciones:</strong> si decides adquirir <strong>Libris Pro</strong> (pago único vitalicio), la transacción es procesada exclusivamente por la tienda correspondiente: <strong>Google Play Billing</strong> en Android o <strong>Microsoft Store</strong> en Windows. Libris no recibe ni almacena datos bancarios, números de tarjeta ni información financiera; únicamente recibe de la tienda la confirmación del estado de compra para habilitar el plan Pro.</li>
 </ol>
 
 <h2 id="permisos">4. Permisos del dispositivo</h2>
 <p>Libris solicita únicamente los permisos mínimos estrictamente necesarios para sus funciones:</p>
 <ul>
   <li><strong>Acceso a archivos seleccionados por el usuario (Storage Access Framework en Android / selector nativo en Windows):</strong> utilizado únicamente para importar los libros o imágenes de portada que tú seleccionas. Libris no escanea tus archivos personales sin tu acción.</li>
-  <li><strong>Acceso a red / Wi-Fi (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>):</strong> empleado exclusivamente para la descarga voluntaria de paquetes de voz, el diccionario flotante integrado, la validación de compras en Google Play y la sincronización directa en red local Wi-Fi LAN.</li>
+  <li><strong>Acceso a red / Wi-Fi (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>):</strong> empleado exclusivamente para la descarga voluntaria de paquetes de voz, el diccionario flotante integrado, la validación de compras en Google Play y Microsoft Store y la sincronización directa en red local Wi-Fi LAN.</li>
   <li><strong>Servicio en primer plano de reproducción multimedia (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>) y notificaciones (opcional):</strong> permite continuar la lectura en voz alta con controles multimedia mientras la pantalla está apagada o usas otra app.</li>
   <li><strong>Mantener pantalla encendida (<code>WAKE_LOCK</code> / <code>FLAG_KEEP_SCREEN_ON</code>):</strong> usado cuando activas la opción de evitar el bloqueo de pantalla durante la lectura o mientras está activa la reproducción de voz.</li>
 </ul>
